@@ -25,7 +25,7 @@ We're a software house of 50+ engineers (17 of them senior blockchain engineers)
 
 ### Trusted by
 
-Elliptic · Cryptio · Colony · Joystream · Paribus · Artclear · Profectus
+[Elliptic](https://www.elliptic.co/) · [Cryptio](https://cryptio.co/) · [Colony](https://www.colonylab.io/) · [Joystream](https://github.com/Joystream) · [Paribus](https://github.com/paribus) · [Artclear](https://www.artclear.com/) · [Profectus](https://www.profectusgroup.com/)
 
 ISO 9001 & ISO 27001 certified · Kick-off within two weeks
 
